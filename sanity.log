@@ -1,0 +1,15 @@
+[INFO  00000000] === Nortel Millennium Z180 Emulator — NBA1F02 V1.0 ===
+[INFO  00000000] ROM: NBA1F02.bin  clock: 9216000 Hz  92160 cycles/tick
+[INFO  00000000] UI: headless mode active
+[INFO  00000000] LCD init: 2×20 VFD (CU20026SCPB-T23A)
+[INFO  00000000] Card reader init
+[INFO  00000000] Coin init
+[INFO  00000000] Telephony daughterboard init: keypad + handset routed to host
+[INFO  00000000] Modem (ASCI1) init
+[INFO  00000000] ASCI0 init
+[INFO  00000000] Audio init
+[INFO  00000000] Display init: language=0
+[INFO  00000000] Call processing init
+[INFO  00000000] Microwire serial storage init (factory defaults seeded)
+[STUB  00000000] FUN_BANK_03__5000 (alarm_eeprom_setup)() invocation #1
+[INFO  00000000] Alarms init

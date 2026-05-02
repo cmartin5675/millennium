@@ -1,0 +1,33 @@
+[INFO  00000000] === Nortel Millennium Z180 Emulator — NBA1F02 V1.0 ===
+[INFO  00000000] ROM: NBA1F02.bin  clock: 9216000 Hz  92160 cycles/tick
+[INFO  00000000] UI: headless mode active
+[INFO  00000000] LCD init: 2×20 VFD (CU20026SCPB-T23A)
+[INFO  00000000] Card reader init
+[INFO  00000000] Coin init
+[INFO  00000000] Telephony daughterboard init: keypad + handset routed to host
+[INFO  00000000] Modem (ASCI1) init
+[INFO  00000000] ASCI0 init
+[INFO  00000000] Audio init
+[INFO  00000000] Display init: language=0
+[INFO  00000000] Call processing init
+[INFO  00000000] Microwire serial storage init (factory defaults seeded)
+[STUB  00000000] FUN_BANK_03__5000 (alarm_eeprom_setup)() invocation #1
+[INFO  00000000] Alarms init
+[INFO  00000100] SIM: telephony daughterboard handset lifted (off-hook)
+[INFO  00000100] Telephony hookswitch: OFF-HOOK
+[INFO  00000100] Call state: 0 → 1
+[INFO  00000100] Call: off-hook
+[INFO  02000000] Emulator stopped after 2000000 ticks (1 stub calls)
+[INFO  02000000] Final PC: 0x04F3
+[INFO  02000000] DIAG: IFF1=1 IM=1 TCR=0x11 I=0x01 IL=0x00 TMDR0=0x0280
+[INFO  02000000] DIAG: BBR=0x00 CBR=0x38 CBAR=0x85
+[INFO  02000000] DIAG: max_BBR=0x1B last_BBR=0x00 mmu_changes=29
+[INFO  02000000] DIAG: PC hit 0x0515 count=24001243  last PC pre-stop=0x024C
+[INFO  02000000]   04F3  ld    ix,$F7A1
+[INFO  02000000]   04F7  push  hl
+[INFO  02000000]   04F8  ld    h,$18
+[INFO  02000000]   04FA  ld    l,a
+[LCD   02000000] ┌────────────────────┐
+[LCD   02000000] │                    │
+[LCD   02000000] │                    │
+[LCD   02000000] └────────────────────┘
